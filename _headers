@@ -1,0 +1,7 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-y1+cdj2Fe1P50ANM0sldq4KEFaHIQo+aKTTNdZaEpAQ='; style-src 'self' 'sha256-sugdog86oD8TKcU9J+3C3qvxpf0U1D46Sr1vM/Z1tZw='; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()
+/sw.js
+  Cache-Control: no-cache

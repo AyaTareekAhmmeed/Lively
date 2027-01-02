@@ -1,0 +1,49 @@
+{
+  "name": "LIVELY · Your next chapter",
+  "short_name": "LIVELY",
+  "description": "Create your 2027 Mini Me, keep three small promises and watch yourself grow. Free, no sign-up, and we keep nothing.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF9ED",
+  "theme_color": "#FFF9ED",
+  "categories": [
+    "lifestyle",
+    "productivity",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My day",
+      "url": "./#/today"
+    },
+    {
+      "name": "Bingo",
+      "url": "./#/bingo"
+    },
+    {
+      "name": "Make a card",
+      "url": "./#/share"
+    }
+  ]
+}
